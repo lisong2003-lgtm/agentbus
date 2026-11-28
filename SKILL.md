@@ -1,16 +1,16 @@
 ---
 name: agentbus
 description: "多 agent 共享文件夹任务总线：派单、领取、回执、台账，每一步留痕；角色由 CONTRACT.md 决定，不绑定任何产品。"
-version: 0.2.0
+version: 0.2.1
 slug: agentbus
-displayName: "Agent Bus"
+displayName: "智能体任务总线"
 summary: "零依赖单文件任务总线。把活派给另一个 agent，结果可追查、可复核。"
 tags: [task-bus, multi-agent, handoff, audit, cli, coordination]
 homepage: "https://github.com/lisong2003-lgtm/agentbus"
 license: MIT
 ---
 
-# Agent Bus
+# 智能体任务总线
 
 一个共享文件夹当任务总线。派单方建任务包，执行方领取、干活、写回执，
 `complete` 时校验结论码并记台账。没有 broker、没有 socket、没有数据库。
