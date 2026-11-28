@@ -1,7 +1,7 @@
 ---
 name: agentbus
 description: "多 agent 共享文件夹任务总线：派单、领取、回执、台账，每一步留痕；角色由 CONTRACT.md 决定，不绑定任何产品。"
-version: 0.2.1
+version: 0.2.2
 slug: agentbus
 displayName: "智能体任务总线"
 summary: "零依赖单文件任务总线。把活派给另一个 agent，结果可追查、可复核。"

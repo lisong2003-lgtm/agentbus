@@ -37,7 +37,7 @@ try:  # Windows
 except ImportError:  # pragma: no cover - POSIX
     msvcrt = None  # type: ignore[assignment]
 
-VERSION = "0.2.1"
+VERSION = "0.2.2"
 SCRIPT = Path(__file__).resolve()
 
 # 编号只要求"大写前缀 + 日期 + 序号"，不绑定任何产品缩写。
